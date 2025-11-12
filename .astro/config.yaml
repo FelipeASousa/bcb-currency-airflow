@@ -1,0 +1,4 @@
+project:
+    name: astro-bcb
+postgres:
+    port: 55432
